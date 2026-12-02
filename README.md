@@ -1,4 +1,4 @@
-# Prism - Interlude
+﻿# Prism - Interlude
 
 [Русский](#русский) · [English](#english)
 
@@ -7,6 +7,12 @@
 **Prism - Interlude** (раньше — Living World) — одиночная игра в Lineage II Interlude, в которой мир живёт и без других игроков. Сборка разработчика **DevWS-Bentner163**. Вы создаёте свой мир на своём компьютере, выбираете скорость развития и количество ИИ-персонажей и играете в удобном темпе. Рядом с вами охотятся, торгуют, учатся, заводят друзей и кланы персонажи, которыми управляет компьютер. У каждого свой характер, привычки, друзья и цели. Мир и персонажи сохраняются между запусками.
 
 Игровой клиент в комплект не входит: нужна ваша собственная копия Lineage II Interlude.
+
+**Официальные ссылки:**
+- Сайт: https://worldsim.pro
+- Telegram: https://t.me/prismproject1
+- Пикабу: https://pikabu.ru/@DevWS
+
 
 ИИ в группах выполняют роли танков, лекарей и саппортов. Например, Sword Singer и Bladedancer поддерживают группу песнями и танцами. Союзники восстанавливают ману и могут воскресить павших после боя. Группы ИИ могут собирать фрагменты для походов в Dimensional Rift. ИИ торгуют с игроками через личные лавки и используют клановый склад для обмена материалами. Мир может включать Zariche и Akamanah, а реакцию ИИ на их владельцев можно настроить.
 
@@ -85,6 +91,9 @@
 - личные магазины в Dion, Giran и Aden; цены зависят от спроса, продавцы выставляют и забирают товар;
 - ремесло: рецепты, материалы, изготовление на продажу;
 - прямой обмен между персонажами;
+- оффлайн-торговля и оффлайн-крафт (команда `.offline`, автоматический перевод при выходе, сохранение после перезапуска мира и торговый брокер в Alt+B);
+- командные ивенты TvT, массовое PvP по флагу, походы кланов и альянсов на эпических боссов (Baium, Antharas, Valakas, Sailren), осадная инженерия и межгородская торговля ИИ;
+- встроенный атлас Interlude на живой Карте ИИ, обновлённые GM Shop и NPC Баффер, а также опциональные настройки дальности прорисовки и отдаления камеры в лаунчере;
 - для вас: магазин предметов по типам и грейдам, баффер с готовыми наборами воина и мага, смена профессии.
 
 **Кланы**
@@ -194,6 +203,12 @@
 **Prism - Interlude** (formerly Living World) is a single-player Lineage II Interlude game in which the world lives on without other players. Built by **DevWS-Bentner163**. You create your own world on your own computer, choose the pace of progress and the number of AI characters, and play at your own speed. Computer-controlled characters hunt, trade, learn, make friends and clans around you. They behave like real players: each has its own temperament, habits, friends and goals. Your world and its characters persist between sessions.
 
 The game client is not included: you need your own copy of Lineage II Interlude.
+
+**Official Links:**
+- Website: https://worldsim.pro
+- Telegram: https://t.me/prismproject1
+- Pikabu: https://pikabu.ru/@DevWS
+
 
 AI parties include tanks, healers and support characters. Sword Singer and Bladedancer support the party with songs and dances. Allies can restore mana and resurrect fallen party members after combat. AI parties can collect fragments for trips into the Dimensional Rift. AI characters trade through player shops and share materials through clan warehouses. Worlds can feature Zariche and Akamanah, with configurable AI reactions to their wielders.
 
@@ -375,4 +390,5 @@ Everything about your world is managed in one window, with no command line and n
 ### Planned
 
 Siege clan halls; further testing and polish of sieges, Olympiad, heroes and raids, and manual acceptance with the game client (combat, trading, party commands).
+
 
