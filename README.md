@@ -68,6 +68,8 @@
 
 ### Что реализовано
 
+В группе можно отдавать ИИ команды через чат и Alt+B. Персонажи могут следовать за игроком, ждать на месте или атаковать выбранную цель. При выборе места охоты они учитывают уровень добычи и высоту, а оружие и броню подбирают с учётом профессии. Кооператив позволяет открыть сохранённый мир для друзей через настройки лаунчера. В настройках мира можно включить городских торговцев сосками и гномов-крафтеров выбранных грейдов.
+
 **Живые персонажи**
 - охотятся по правилам игры: ищут подходящие места, подбирают добычу, пьют зелья, отдыхают, убегают от слишком сильных монстров и обходят места, где погибли;
 - учатся на собственном опыте: что-то приносит добычу и опыт, где-то слишком опасно — со временем каждый выбирает своё;
@@ -263,6 +265,8 @@ Everything about your world is managed in one window, with no command line and n
 - “Setup and update…” and “Check for updates” — installing a package from a file and checking for new versions.
 
 ### What is implemented
+
+You can give AI party members orders through chat and Alt+B. They can follow you, hold their position or attack your selected target. They consider monster levels and elevation when choosing where to hunt and use class profiles to select weapons and armor. Co-op lets you open a saved world to friends through the launcher settings. World settings let you enable city shot vendors and dwarven crafters of selected grades.
 
 **Living characters**
 - hunt by the rules of the game: look for suitable places, pick up loot, drink potions, rest, run from monsters that are too strong and avoid places where they died;
