@@ -16,6 +16,8 @@
 
 ИИ в группах выполняют роли танков, лекарей и саппортов. Например, Sword Singer и Bladedancer поддерживают группу песнями и танцами. Союзники восстанавливают ману и могут воскресить павших после боя. Группы ИИ могут собирать фрагменты для походов в Dimensional Rift. ИИ торгуют с игроками через личные лавки и используют клановый склад для обмена материалами. Мир может включать Zariche и Akamanah, а реакцию ИИ на их владельцев можно настроить.
 
+Знакомого ИИ можно позвать к себе через личный чат или список друзей в Alt+B. Для группы доступны команды сбора и адресная просьба о передаче маны. В кооперативе гости из локальной сети подключаются к адресу хозяина мира.
+
 ### Установка
 
 1. Скачайте `Prism-Interlude-Setup.exe` из [последнего выпуска](https://github.com/bentner163-source/PrismLineage2/releases/latest) и запустите его. Если Windows покажет предупреждение SmartScreen, нажмите «Подробнее» → «Выполнить в любом случае».
@@ -213,6 +215,8 @@ The game client is not included: you need your own copy of Lineage II Interlude.
 
 
 AI parties include tanks, healers and support characters. Sword Singer and Bladedancer support the party with songs and dances. Allies can restore mana and resurrect fallen party members after combat. AI parties can collect fragments for trips into the Dimensional Rift. AI characters trade through player shops and share materials through clan warehouses. Worlds can feature Zariche and Akamanah, with configurable AI reactions to their wielders.
+
+You can call familiar AI companions in private chat or from the Alt+B friends list. Party chat supports regrouping and targeted mana requests. In local-network co-op, guests connect to the host PC’s address.
 
 ### Installation
 
