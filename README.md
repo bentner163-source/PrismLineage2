@@ -70,6 +70,8 @@
 
 ### Что реализовано
 
+- ИИ учитывают этаж и ход боя при охоте и отходе, адресно лечат и воскрешают по просьбе. Они добывают материалы, крафтят экипировку, покупают бижутерию и пользуются штатной заточкой.
+
 В группе можно отдавать ИИ команды через чат и Alt+B. Персонажи могут следовать за игроком, ждать на месте или атаковать выбранную цель. При выборе места охоты они учитывают уровень добычи и высоту, а оружие и броню подбирают с учётом профессии. Кооператив позволяет открыть сохранённый мир для друзей через настройки лаунчера. В настройках мира можно включить городских торговцев сосками и гномов-крафтеров выбранных грейдов.
 
 **Живые персонажи**
@@ -269,6 +271,8 @@ Everything about your world is managed in one window, with no command line and n
 - “Setup and update…” and “Check for updates” — installing a package from a file and checking for new versions.
 
 ### What is implemented
+
+- AI accounts for elevation and combat progress when hunting or retreating, and directs requested healing and resurrection to the player. AI gathers materials, crafts equipment, shops for jewelry, and uses the game’s enchant system.
 
 You can give AI party members orders through chat and Alt+B. They can follow you, hold their position or attack your selected target. They consider monster levels and elevation when choosing where to hunt and use class profiles to select weapons and armor. Co-op lets you open a saved world to friends through the launcher settings. World settings let you enable city shot vendors and dwarven crafters of selected grades.
 
