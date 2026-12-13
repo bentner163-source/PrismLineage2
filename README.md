@@ -1,101 +1,55 @@
-# Prism – Interlude
+# Prism · Lineage II Interlude
 
 [Русский](#русский) · [English](#english)
 
 ## Русский
 
-**Prism – Interlude** — одиночная (и кооперативная по локальной сети) сборка **Lineage II Interlude**, в которой мир живёт сам, даже когда вы играете один. Разработка **DevWS-Bentner163**.
+**Prism (Lineage II Interlude)** — одиночная сборка Lineage II Interlude с живым автономным миром, который развивается вместе с вами. Создайте собственный мир, настройте рейты, расписание и количество ИИ-персонажей, и играйте в удобном темпе — без доната, вайпов и привязки к онлайну.
 
-Вы создаёте собственный мир на своём ПК, настраиваете рейты, возраст мира, количество ИИ-персонажей и правила сервера. Рядом с вами охотятся, собирают пати, торгуют, крафтят, вступают в кланы, ходят на осады, Олимпиаду и рейды компьютерные персонажи со своими характерами, привычками и памятью. Весь прогресс сохраняется между запусками.
+### Главные особенности
+- **Живой мир с сотнями ИИ-персонажей:** персонажи сами качаются по локациям 1–80, проходят профы, собирают пати, вступают в кланы, торгуют в лавках и окне обмена, ходят на Рейд-Боссов, Олимпиаду, осады замков и ивенты.
+- **Встроенный локальный ИИ — Prism AI (опционально):** локальный движок с адаптивной нагрузкой на ПК (режимы *Экономия / Авто / Максимум*). Ведёт живое общение в ПМ, пати, клане и белом чате, помнит отношения с игроком (друг / нейтрал / враг), торгуется в лавках, подсказывает по спотам, билдам, квестам и РБ, а также принимает тактические решения в бою, на осадах, в PvP и рейдах.
+- **Поиск рейда и управление отрядом:** собирайте группы и рейды на нужного РБ с выбором размера и режима приёма (авто / ручной), управляйте ИИ-сопартийцами через команды в пати-чате и меню управления.
+- **Всё в одном лаунчере:** светлая и тёмная тема, управление мирами и сохранениями, `Alt+B` со статусом РБ, рейтингами и сервисами, встроенная установка и обновление **Prism AI**.
 
-> Игровой клиент в комплект не входит: требуется ваша собственная копия **Lineage II Interlude**.
+### Установка на Windows
+1. Открой [Releases](https://github.com/bentner163-source/PrismLineage2/releases) и скачай установщик `Prism-Interlude-Setup.exe` (~590 МБ).
+2. Запусти `Prism-Interlude-Setup.exe`, выбери папку установки и дождись распаковки.
+3. Открой `LivingWorld.exe` в папке `LivingWorld` внутри установленного каталога. Создай или выбери мир.
+4. При первом запуске укажи `system/L2.exe` из своей копии клиента Lineage II Interlude (клиент устанавливается отдельно).
+5. Настрой рейты и численность ИИ («Население ИИ…») при остановленном мире и нажми «Запустить». Перед закрытием лаунчера выйди из игры и нажми «Остановить».
 
-**Официальные ссылки:**
-- Сайт: https://worldsim.pro
-- Telegram: https://t.me/prismproject1
-- Пикабу: https://pikabu.ru/@DevWS
+### Установка и обновление локального ИИ (Prism AI, опционально)
+Базовая игра работает и без локального ИИ (со встроенным классическим ИИ). Чтобы включить **Prism AI** (требуется ~5.4 ГБ на диске и видеокарта с 6–8+ ГБ VRAM либо 16+ ГБ ОЗУ):
+- **Способ 1 — Автоматически через лаунчер (рекомендуется):** нажми **«Локальный ИИ (Prism AI)…» → «Скачать Prism AI с GitHub»**. Лаунчер сам скачает части движка и ядра (< 2 ГБ каждая) с поддержкой докачки, проверит SHA-256, склеит ядро и установит игровой адаптер. При выходе обновлений адаптера лаунчер докачает **только сам адаптер (~30–60 МБ)** без повторной загрузки ядра.
+- **Способ 2 — Ручная оффлайн-установка из папки:** скачай со страницы релиза `prism-ai-manifest.json`, `prism-ai-engine.zip`, `prism-ai-interlude.lora.gguf` и части `prism-ai-core.part01`, `prism-ai-core.part02`, `prism-ai-core.part03`, положи их в любую папку (или в папку `llm-test` внутри игры), затем в лаунчере выбери **«Локальный ИИ (Prism AI)…» → «Собрать из локальных файлов»** — лаунчер проверит целостность и сам склеит комплект.
 
-### Быстрый старт
-
-1. Скачайте `Prism-Interlude-Setup.exe` из [последнего выпуска](https://github.com/bentner163-source/PrismLineage2/releases/latest) и установите сборку (при предупреждении Windows SmartScreen нажмите «Подробнее» → «Выполнить в любом случае»).
-2. Запустите **Prism**, создайте новый мир и задайте его параметры (рейты, возраст мира, количество ИИ и сервисы).
-3. Укажите файл `system\L2.exe` из вашей копии клиента Interlude. Лаунчер сам пропишет локальный адрес в `system\l2.ini` и сохранит резервную копию `l2.ini.prism-original`.
-4. Нажмите **«ИГРАТЬ»**. После выхода из игры нажмите **«ОСТАНОВИТЬ»** в лаунчере, чтобы мир корректно сохранился.
-
-> ИИ-персонажами управляет программа, а не живые люди — их поведение иногда может быть непредсказуемым. Проект активно развивается.
-
-### Возможности лаунчера
-
-- **Управление мирами:** создание, запуск, остановка, копирование, удаление миров, выбор **пользовательской папки хранения миров**, ускорение симуляции («прожить» несколько игровых дней) и раздельные счётчики **реального времени онлайна** и **времени симуляции**.
-- **Настройка живого мира:** гибкое число ИИ онлайн (включая `0` — игра без ИИ), включение/отключение групп, торговли, кланов, PvP, чата, обучения ИИ и типа сервера (Классика, Крафт, PvP-Крафт, PvP).
-- **Режим ГМ и честная игра:** переключатель **«Режим ГМ»** позволяет добровольно отключать админ-права на уровне сервера и возвращать их в любой момент.
-- **Сервисы и баланс:** NPC-баффер (готовые наборы и баффы саммонов), GM Shop с профилями по грейдам, Менеджер профессий, выбор правил саб-классов (классические или без ограничений), Mana Potion, мобы-чемпионы, настройки заточки, веса, баффов, осад и эпических боссов.
-- **Карта ИИ и кооператив:** живая карта мира с позициями ИИ-персонажей, окно «Информация о мире», настройка кооператива по локальной сети и встроенная проверка обновлений (RU / EN).
-
-### Что есть в мире
-
-- **Живые ИИ-персонажи:** развиваются с 1 до 80 уровня, проходят квесты на профессии, учатся на собственном опыте, экономят ману в бою, меняют экипировку, затачивают вещи и отдыхают при усталости.
-- **Группы и управление ИИ:** роли танков, хилеров, саппортов (включая песни и танцы) и ДД; приоритетное воскрешение и позиционирование лекарей. Управлять ИИ можно через текстовые команды в чате, через **Alt+B** или через отдельную панель по **Shift + ЛКМ** (карточка персонажа, команды по категориям, управление всей группой и памятка команд).
-- **Общение и социальная память:** ИИ отвечают в чате, поздравляют с уровнем, благодарят за помощь, предупреждают об опасности, зовут в пати и клан, запоминают друзей и врагов.
-- **Экономика и торговля:** личные лавки в городах с конкурентным ценообразованием, крафт, прямой обмен с игроком, городские боты-торговцы сосками и крафтеры, оффлайн-торговля (`.offline`) и торговый брокер в Alt+B.
-- **Кланы, осады, Олимпиада и ивенты:** кланы, академии, альянсы, клан-холлы, клановые войны, осады замков (классические и по расписанию), Олимпиада и герои, рейды и эпические боссы, Dimensional Rift, проклятое оружие (Zariche / Akamanah) и командные ивенты (TvT).
-
-### Частые вопросы
-
-- **Нужен ли интернет или другие игроки?** Нет, мир работает полностью локально на вашем ПК.
-- **Сохраняются ли мир и персонажи?** Да, всё сохраняется между запусками; можно держать несколько разных миров.
-- **Меняет ли Prism клиент игры?** Только адрес сервера в `system\l2.ini` (исходный файл сохраняется рядом как `l2.ini.prism-original`).
-
-### В планах
-
-Поддержка хроник **High Five** в основном лаунчере, дальнейшая полировка осад, клан-холлов, Олимпиады, рейдов и живого поведения ИИ.
+### Обновление игры с прошлых версий
+- **Автоматически:** нажми **«Проверить обновления»** в лаунчере — скачаются только изменившиеся компоненты, миры сохранятся.
+- **Вручную:** скачай `Prism-Interlude-Update-X.Y.zip` со страницы релиза и распакуй с заменой в корень папки с игрой (сохранения миров не затрагиваются).
 
 ---
 
 ## English
 
-**Prism – Interlude** is a single-player (and LAN co-op) **Lineage II Interlude** sandbox where the world stays alive even when you play solo. Developed by **DevWS-Bentner163**.
+**Prism (Lineage II Interlude)** is a single-player Lineage II Interlude world populated by autonomous AI players. Create your own persistent world, configure progression rates and AI population, and play at your own pace.
 
-Create your own local world, tune rates, world age, AI population, and server rules. Around you, computer-controlled characters hunt, form parties, craft, trade, join clans, fight in sieges, Olympiad, and raids — each with their own personality, habits, and memory. Everything persists between sessions.
+### Key Features
+- **Autonomous Living World:** AI characters level from 1 to 80, complete class transfers, form parties and clans, trade via stalls and direct trade, challenge Raid Bosses, compete in Olympiad, and fight in castle sieges.
+- **Optional Local Prism AI Engine:** runs locally with adaptive PC load control (*Economy / Auto / Maximum*). Powers natural in-character chat, relationship memory, stall bargaining, L2 gameplay advice, and tactical decisions in combat, raids, PvP, and sieges.
+- **Raid Finder & Squad Control:** assemble custom-sized raid parties with auto/manual approval and command AI teammates via party chat or the management panel.
+- **All-in-One Launcher:** light & dark themes, world/save management, rich `Alt+B` hub, and built-in **Prism AI** downloader and updater.
 
-> The game client is not included: you need your own copy of **Lineage II Interlude**.
+### Installation on Windows
+1. Open [Releases](https://github.com/bentner163-source/PrismLineage2/releases) and download `Prism-Interlude-Setup.exe`.
+2. Run `Prism-Interlude-Setup.exe`, choose an installation folder, and wait for extraction.
+3. Open `LivingWorld.exe` inside the installed `LivingWorld` folder, create or select a world, and point to `system/L2.exe` from your own Lineage II Interlude client (required separately).
+4. Configure rates and AI population while the world is stopped, then launch. Exit the game and click **Stop** before closing the launcher.
 
-**Official Links:**
-- Website: https://worldsim.pro
-- Telegram: https://t.me/prismproject1
-- Pikabu: https://pikabu.ru/@DevWS
+### Optional Local Prism AI Setup & Updates
+- **Automatic (recommended):** click **Local AI (Prism AI)… → Download Prism AI from GitHub** in the launcher. It downloads `< 2 GiB` chunks with resume & SHA-256 verification and assembles the engine automatically. Future adapter updates download only the lightweight adapter (~30–60 MB).
+- **Manual offline assembly:** download `prism-ai-manifest.json`, `prism-ai-engine.zip`, `prism-ai-interlude.lora.gguf`, and `prism-ai-core.part01..03` from Releases into any folder, then click **Local AI (Prism AI)… → Assemble from local files** in the launcher.
 
-### Quick Start
-
-1. Download `Prism-Interlude-Setup.exe` from the [latest release](https://github.com/bentner163-source/PrismLineage2/releases/latest) and run it (if Windows SmartScreen prompts, click **More info** → **Run anyway**).
-2. Launch **Prism**, create a world, and pick your settings (rates, world age, AI count, and services).
-3. Point the launcher to `system\L2.exe` in your Interlude client folder. Prism updates `system\l2.ini` automatically and keeps a backup (`l2.ini.prism-original`).
-4. Click **PLAY**. After exiting the game, click **STOP** in the launcher so the world saves cleanly.
-
-> AI characters are controlled by software, not real players, so their behavior can occasionally be unpredictable. Prism is actively developed.
-
-### Launcher Features
-
-- **World management:** create, start, stop, copy, and delete worlds, choose a **custom world storage directory**, fast-forward simulation days, and view separate **real online uptime** and **simulation time** counters.
-- **Living world controls:** adjustable AI population (`0` for solo without AI), toggles for parties, trading, clans, PvP, chat, AI learning, and server archetypes (Classic, Craft, PvP-Craft, PvP).
-- **GM Mode toggle:** voluntarily disable Game Master privileges on the server side for fair play and re-enable them whenever you want.
-- **Services & balance:** NPC Buffer (presets + summon buffs), grade-profiled GM Shop, Class Master, classic or unrestricted sub-class rules, configurable Mana Potion, Champion monsters, enchant/weight/buff settings, sieges, and epic bosses.
-- **AI Map & co-op:** live world map showing AI positions, World Info window, LAN co-op support, and built-in update checker (RU / EN).
-
-### Inside the World
-
-- **Living AI characters:** progress from level 1 to 80, run class-change quests, learn from experience, conserve MP in combat, upgrade and enchant gear, and rest when tired.
-- **Parties & AI control:** Tank, Healer, Support (including songs/dances), and DD roles with safe resurrection priority and healer positioning. Command AI via chat, **Alt+B**, or the dedicated **Shift + Left Click** control panel (character card, categorized actions, party commands, and command guide).
-- **Chat & social memory:** AI replies in chat, congratulates level-ups, thanks players for heals/buffs, warns about danger, invites to parties/clans, and remembers friends and rivals.
-- **Economy & trading:** competitor-aware personal stalls, crafting, direct player trade, city shot/craft service bots, offline trade (`.offline`), and the Alt+B trade broker.
-- **Clans, sieges, Olympiad & events:** clans, academies, alliances, clan halls, clan wars, castle sieges, Olympiad & Heroes, raids and epic bosses, Dimensional Rift, cursed weapons (Zariche / Akamanah), and team events (TvT).
-
-### FAQ
-
-- **Do I need internet or other players?** No, everything runs locally on your PC.
-- **Does progress persist?** Yes, both worlds and characters are saved between sessions, and you can keep multiple worlds.
-- **Does Prism modify my client?** Only the server address in `system\l2.ini` (original backed up as `l2.ini.prism-original`).
-
-### Planned
-
-**High Five** chronicle support in the main launcher, plus ongoing improvements to sieges, clan halls, Olympiad, raids, and AI behavior.
+### Updating from Previous Versions
+- **Automatic:** click **Check for updates** in the launcher — only changed components are downloaded and your worlds remain intact.
+- **Manual:** extract `Prism-Interlude-Update-X.Y.zip` into your game folder, overwriting existing files (saves are untouched).
