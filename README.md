@@ -21,7 +21,7 @@
 - **Полный контроль над миром:** единый лаунчер со светлой и тёмной темой, живой картой ИИ, сводкой «Инфо о мире», гибкой настройкой рейтов, заточки, баффера, GM Shop, чемпионов, ивентов и осад. Внутри игры — удобная панель `Alt+B` (поиск рейда, КП и друзья, брокер, кланы, хроника) и расширенная ГМ-панель **`//admin → Prism GM`**.
 
 ### Установка на Windows
-1. Открой [Releases](https://github.com/bentner163-source/PrismLineage2/releases) и скачай установщик `L2Prism-Setup-2.5.exe`.
+1. Открой [Releases](https://github.com/bentner163-source/PrismLineage2/releases) и скачай установщик `L2Prism-Setup-2.5.1.exe`.
 2. Запусти установщик, выбери папку установки и дождись распаковки.
 3. Открой `LivingWorld.exe` в папке `LivingWorld`, выбери хронику (**Interlude** или **High Five**) в верхней панели и создай мир.
 4. При первом запуске укажи `system/L2.exe` из своей копии клиента Lineage II Interlude и/или Lineage II High Five (клиенты игры подключаются отдельно).
@@ -34,7 +34,7 @@
 
 ### Обновление игры с прошлых версий
 - **Автоматически (рекомендуется):** нажми **«Установка / обновление…» → «Проверить и обновить»** в лаунчере — скачаются только изменившиеся компоненты, все ваши миры и сохранения останутся на месте.
-- **Вручную:** скачай `L2Prism-Update-2.5.zip` со страницы релиза и распакуй с заменой в папку с игрой (сохранения не затрагиваются).
+- **Вручную:** скачай `L2Prism-Update-2.5.1.zip` со страницы релиза и распакуй с заменой в папку с игрой (сохранения не затрагиваются).
 
 ---
 
@@ -55,7 +55,7 @@
 - **Complete World Control:** one launcher with light & dark themes, live AI Map, World Info rankings, and full customization for rates, enchanting, NPC Buffer, GM Shop, Champions, Events, and Sieges. In-game: rich `Alt+B` hub (Raid Finder, CP/Friends, Broker, Clans, World Chronicle) and the full **`//admin → Prism GM`** panel.
 
 ### Installation on Windows
-1. Open [Releases](https://github.com/bentner163-source/PrismLineage2/releases) and download `L2Prism-Setup-2.5.exe`.
+1. Open [Releases](https://github.com/bentner163-source/PrismLineage2/releases) and download `L2Prism-Setup-2.5.1.exe`.
 2. Run the installer, choose an installation folder, and wait for extraction.
 3. Open `LivingWorld.exe` inside the `LivingWorld` folder, pick **Interlude** or **High Five** in the top bar, and create a world.
 4. On first launch, select `system/L2.exe` from your own Lineage II Interlude and/or High Five client (game clients are required separately).
@@ -67,4 +67,4 @@
 
 ### Updating from Previous Versions
 - **Automatic (recommended):** click **Install / update… → Check and update** in the launcher — only changed components are downloaded and your worlds stay intact.
-- **Manual:** extract `L2Prism-Update-2.5.zip` into your game folder, overwriting existing files (saves remain untouched).
+- **Manual:** extract `L2Prism-Update-2.5.1.zip` into your game folder, overwriting existing files (saves remain untouched).
